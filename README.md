@@ -10,7 +10,7 @@ home-automation modules, telephony glue for Asterisk and a few monitoring plugin
 
 - [Quick Authenticator](https://www.quickauthenticator.com): 2FA (TOTP) authenticator for the macOS menu bar
 - [Clip2Cloud](https://www.clip2cloud.com): browser extension that saves images and videos straight to your own cloud
-- [QuantumSIP](https://github.com/ktnbch/MacroSIP): SIP softphone for macOS on Apple Silicon (Swift, SwiftUI, PJSIP)
+- [QuantumSIP](https://www.quantumsip.app): SIP softphone for macOS with a post-quantum key exchange (TLS 1.3, ML-KEM), based on MacroSIP ([source](https://github.com/ktnbch/MacroSIP))
 - Device and production tooling for embedded hardware: J-Link flashing, Zephyr configuration, HIL test benches, digital twins
 
 All projects, with details: **[ktnbch.com](https://www.ktnbch.com/en/#work)**
