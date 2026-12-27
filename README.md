@@ -4,7 +4,7 @@ Independent senior software engineer and architect from Wiesbaden, Germany.
 I build software for clients at a fixed price and license my own products.
 
 Most of my work is client work and stays private, so what you see here is a small part of it:
-home-automation modules, telephony glue for Asterisk and a few monitoring plugins I wrote for my own setup.
+home-automation modules, monitoring plugins and the firmware for the LED display on my sideboard.
 
 **What I ship**
 
@@ -21,6 +21,14 @@ home-automation modules, telephony glue for Asterisk and a few monitoring plugin
 - [GophiMail](https://www.ktnbch.com/en/work/postfixadmin-alternative-postfix-web-ui/): lean Postfixadmin alternative in Go
 - [BlitzSignatur](https://www.ktnbch.com/en/work/docuseal-self-hosted-docusign-alternative/): e-signatures hosted in the EU, based on DocuSeal
 - [WhatsApp assistant](https://www.ktnbch.com/en/work/whatsapp-voice-message-to-text/): turns voice messages into summaries and to-dos
+- [Tronbyt LED display](https://www.ktnbch.com/en/work/tronbyt-led-matrix-display-kubernetes-monitoring/): 64×64 LED matrix that shows Grafana alerts, Kubernetes cluster load and CI costs ([firmware](https://github.com/ktnbch/tronbyt-firmware))
+- [dspdeck](https://www.ktnbch.com/en/work/minidsp-flex-web-interface-home-assistant/): web interface for the miniDSP Flex, a hobby project that got out of hand
+
+**Open source**
+
+- [tronbyt-firmware](https://github.com/ktnbch/tronbyt-firmware): Tronbyt firmware for the Waveshare ESP32-S3 64×64 LED matrix, with audio and clap-to-switch
+- [FHEM-SMA-Speedwire](https://github.com/ktnbch/FHEM-SMA-Speedwire) and [FHEM-TPLink-HS110](https://github.com/ktnbch/FHEM-TPLink-HS110): FHEM modules for SMA energy meters and TP-Link smart plugs, part of the official FHEM distribution since 2016
+- [collectd-plugin-VMG4005-B50A](https://github.com/ktnbch/collectd-plugin-VMG4005-B50A) and [collectd-plugin-VMG1312-B30A-xDSL](https://github.com/ktnbch/collectd-plugin-VMG1312-B30A-xDSL): DSL line monitoring for Zyxel modems
 
 **Also**
 
