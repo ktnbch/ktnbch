@@ -12,8 +12,10 @@ home-automation modules, monitoring plugins and the firmware for the LED display
 - [Clip2Cloud](https://www.clip2cloud.com): browser extension that saves images and videos straight to your own cloud
 - [QuantumSIP](https://www.quantumsip.app): SIP softphone for macOS with a post-quantum key exchange (TLS 1.3, ML-KEM), based on MacroSIP ([source](https://github.com/ktnbch/MacroSIP))
 - [Fräulein Kubit](https://www.ktnbch.com/en/work/ai-phone-system-asterisk/): AI phone system on Asterisk with voice agents and a post-quantum key exchange
+- [VersaVox](https://www.versavox.app): voice assistant that guides technicians hands-free through manuals, built at Vicosmo
 - [ClubSteward](https://clubsteward.app): back-of-house platform for tennis and golf facilities (in development)
 - [Scangopher](https://www.ktnbch.com/en/work/scan-to-google-drive-ocr-auto-rename-pdf/): scans to a searchable, neatly named Google Drive archive with OCR and AI (available on request)
+- [InvoiceStamper](https://www.invoicestamper.com) ([KontierStempel](https://www.kontierstempel.de) in German): puts an accounts payable stamp on PDF invoices, Mac and Windows apps on a shared Go core (launching soon)
 
 **In-house tools**
 
